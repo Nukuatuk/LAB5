@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LAB5</string>
+    <string name="search_placeholder">Введите аэропорт отправления</string>
+    <string name="clear">Очистить</string>
+    <string name="favorite">Избранное</string>
+    <string name="flights_from">Рейсы из %1$s</string>
+    <string name="favorite_routes">Избранные маршруты</string>
+    <string name="no_flights_from_airport">Нет рейсов из выбранного аэропорта</string>
+    <string name="empty_favorites">Избранных рейсов пока нет. Введите аэропорт и нажмите звезду у нужного рейса.</string>
+    <string name="depart">ОТПРАВЛЕНИЕ</string>
+    <string name="arrive">ПРИБЫТИЕ</string>
+    <string name="airports_not_found">Аэропорты не найдены</string>
+    <string name="airport_search_error">Ошибка поиска аэропортов</string>
+    <string name="no_suitable_flights">Подходящих рейсов нет</string>
+    <string name="flights_not_found">Рейсы не найдены</string>
+</resources>

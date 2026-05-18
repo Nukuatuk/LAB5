@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LAB5</string>
+    <string name="search_placeholder">Enter departure airport</string>
+    <string name="clear">Clear</string>
+    <string name="favorite">Favorite</string>
+    <string name="flights_from">Flights from %1$s</string>
+    <string name="favorite_routes">Favorite routes</string>
+    <string name="no_flights_from_airport">No flights from the selected airport</string>
+    <string name="empty_favorites">There are no favorite flights yet. Enter an airport and tap the star near the needed flight.</string>
+    <string name="depart">DEPART</string>
+    <string name="arrive">ARRIVE</string>
+    <string name="airports_not_found">Airports not found</string>
+    <string name="airport_search_error">Airport search error</string>
+    <string name="no_suitable_flights">No suitable flights</string>
+    <string name="flights_not_found">Flights not found</string>
+</resources>
